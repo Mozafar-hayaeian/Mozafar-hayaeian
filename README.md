@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/profile-banner.svg" alt="Mozafar Hayaeian — Artificial Intelligence, Machine Learning and Deep Learning" width="100%">
+  <img src="docs/images/profile-banner.png" alt="Mozafar Hayaeian — Artificial Intelligence, Machine Learning and Deep Learning" width="100%">
 </p>
 
 <h1 align="center">Hi, I'm Mozafar Hayaeian</h1>
