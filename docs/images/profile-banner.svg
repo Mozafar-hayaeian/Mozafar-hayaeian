@@ -1,11 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title desc">
-<title id="title">Mozafar Hayaeian — Artificial Intelligence and Machine Learning</title><desc id="desc">Dark navy portfolio banner with Mozafar Hayaeian's name, AI focus areas, and a subtle neural-network motif.</desc>
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080D18"/><stop offset="1" stop-color="#101D30"/></linearGradient><linearGradient id="accent"><stop stop-color="#54D6D0"/><stop offset="1" stop-color="#68A7FF"/></linearGradient><radialGradient id="glow"><stop stop-color="#1D7890" stop-opacity=".28"/><stop offset="1" stop-color="#1D7890" stop-opacity="0"/></radialGradient></defs>
-<rect width="1280" height="420" rx="26" fill="url(#bg)"/><circle cx="1050" cy="210" r="330" fill="url(#glow)"/>
-<g stroke="#4FCBCB" stroke-opacity=".42" stroke-width="2" fill="none"><path d="M825 110 965 70 1090 130 1190 72M825 110 900 235 1045 205 1090 130M900 235 1010 330 1160 285 1045 205M1090 130 1190 72 1230 190 1160 285M965 70 1045 205 1010 330M825 110 760 205 900 235"/></g>
-<g fill="#65D9D0"><circle cx="825" cy="110" r="6"/><circle cx="965" cy="70" r="5"/><circle cx="1090" cy="130" r="8"/><circle cx="1190" cy="72" r="5"/><circle cx="900" cy="235" r="7"/><circle cx="1045" cy="205" r="6"/><circle cx="1010" cy="330" r="5"/><circle cx="1160" cy="285" r="8"/><circle cx="1230" cy="190" r="5"/><circle cx="760" cy="205" r="4"/></g>
-<rect x="74" y="76" width="5" height="238" rx="2.5" fill="url(#accent)"/>
-<text x="112" y="165" fill="#F4F7FB" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="54" font-weight="700" letter-spacing="1">MOZAFAR HAYAEIAN</text>
-<text x="115" y="220" fill="#B8C7D8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="25" letter-spacing="2">ARTIFICIAL INTELLIGENCE</text>
-<text x="115" y="265" fill="#6ED8D0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" letter-spacing="1">MACHINE LEARNING  ·  DEEP LEARNING  ·  MULTIMODAL AI</text>
-<text x="115" y="345" fill="#8295AA" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16">MSc Student · Computer Science and Engineering · University of Oulu</text></svg>
+<title id="title">Mozafar Hayaeian — Artificial Intelligence</title>
+<desc id="desc">A dark cinematic technology banner with the name Mozafar Hayaeian, artificial intelligence and machine learning focus areas, and a glowing neural-network brain illustration.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#020711"/><stop offset=".55" stop-color="#06172A"/><stop offset="1" stop-color="#020914"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#008CCB" stop-opacity=".32"/><stop offset="1" stop-color="#008CCB" stop-opacity="0"/></radialGradient>
+ <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#00B8E8"/><stop offset="1" stop-color="#64E8F4"/></linearGradient>
+ <filter id="soft"><feGaussianBlur stdDeviation="13"/></filter>
+</defs>
+<rect width="1280" height="420" rx="20" fill="url(#bg)"/>
+<ellipse cx="1010" cy="180" rx="370" ry="300" fill="url(#halo)"/>
+<path d="M0 330 C190 260 290 410 500 340 S820 255 1010 320 S1170 350 1280 270" fill="none" stroke="#008FCB" stroke-opacity=".38" stroke-width="2"/>
+<path d="M0 355 C190 285 310 420 520 360 S840 275 1030 340 S1180 365 1280 300" fill="none" stroke="#00C9F0" stroke-opacity=".24" stroke-width="1.5"/>
+<g fill="none" stroke="#13BDEB" stroke-opacity=".52" stroke-width="1.5">
+ <path d="M825 80 900 48 980 76 1035 42 1100 78 1170 50 1235 105 1200 170 1240 230 1175 285 1110 260 1050 310 990 275 930 300 885 245 825 255 790 190 830 135Z"/>
+ <path d="M825 80 885 245 980 76 990 275 1100 78 1110 260 1235 105 1200 170 1035 42 1050 310 900 48 930 300"/>
+ <path d="M790 190 900 48 1035 42 1170 50 1240 230 1050 310 885 245"/>
+</g>
+<g fill="#72E9F5">
+ <circle cx="825" cy="80" r="4"/><circle cx="900" cy="48" r="5"/><circle cx="980" cy="76" r="4"/><circle cx="1035" cy="42" r="5"/><circle cx="1100" cy="78" r="4"/><circle cx="1170" cy="50" r="5"/><circle cx="1235" cy="105" r="4"/><circle cx="1200" cy="170" r="5"/><circle cx="1240" cy="230" r="4"/><circle cx="1175" cy="285" r="5"/><circle cx="1110" cy="260" r="4"/><circle cx="1050" cy="310" r="5"/><circle cx="990" cy="275" r="4"/><circle cx="930" cy="300" r="4"/><circle cx="885" cy="245" r="5"/><circle cx="825" cy="255" r="4"/><circle cx="790" cy="190" r="5"/><circle cx="830" cy="135" r="4"/>
+</g>
+<g opacity=".18" filter="url(#soft)" fill="#00C8F0"><circle cx="1030" cy="175" r="110"/><circle cx="1180" cy="110" r="65"/></g>
+<rect x="76" y="78" width="5" height="245" rx="2.5" fill="url(#cyan)"/>
+<text x="112" y="157" fill="#F5F8FC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="54" font-weight="800" letter-spacing="1.5">MOZAFAR HAYAEIAN</text>
+<text x="115" y="216" fill="#F2F7FC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="27" font-weight="500" letter-spacing="5">ARTIFICIAL INTELLIGENCE</text>
+<rect x="115" y="239" width="540" height="3" rx="1.5" fill="url(#cyan)"/>
+<text x="115" y="280" fill="#70E2EE" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19" font-weight="600" letter-spacing="1.2">MACHINE LEARNING  ·  DEEP LEARNING  ·  MULTIMODAL AI</text>
+<text x="115" y="344" fill="#A9BBCD" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17">MSc Student  ·  Computer Science and Engineering  ·  University of Oulu</text>
+</svg>
