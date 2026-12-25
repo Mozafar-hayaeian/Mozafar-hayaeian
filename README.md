@@ -92,7 +92,3 @@ A research resource collection accompanying work on traditional and deep generat
 *Deep Generative Approaches for Over-Sampling Imbalanced Classification Problems: A Comprehensive Review and Comparative Analysis*
 
 Research interests include generative learning, imbalanced classification, and deep learning.
-
-## Contact
-
-- [LinkedIn](https://www.linkedin.com/in/mozafarhayaeian/)
