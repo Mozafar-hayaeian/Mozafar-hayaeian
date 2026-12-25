@@ -1,32 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-labelledby="title desc">
-  <title id="title">Dark technology network banner</title>
-  <desc id="desc">A dark navy abstract background with cyan connected nodes and flowing data lines concentrated on the right.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#02060c"/><stop offset="0.55" stop-color="#071626"/><stop offset="1" stop-color="#020914"/></linearGradient>
-    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0b6dba" stop-opacity="0"/><stop offset="1" stop-color="#00c8ff" stop-opacity=".85"/></linearGradient>
-    <radialGradient id="halo"><stop offset="0" stop-color="#087dbd" stop-opacity=".28"/><stop offset="1" stop-color="#087dbd" stop-opacity="0"/></radialGradient>
-    <filter id="blur"><feGaussianBlur stdDeviation="18"/></filter>
-  </defs>
-  <rect width="1280" height="400" fill="url(#bg)"/>
-  <ellipse cx="1040" cy="170" rx="360" ry="260" fill="url(#halo)"/>
-  <path d="M0 315 C180 260 270 390 470 320 S790 235 970 300 S1140 340 1280 250" fill="none" stroke="#087fc1" stroke-opacity=".28" stroke-width="2"/>
-  <path d="M0 345 C180 285 290 400 500 338 S820 255 1000 315 S1160 350 1280 285" fill="none" stroke="#00baff" stroke-opacity=".22" stroke-width="1.5"/>
-  <g stroke="#0aa8e8" stroke-opacity=".48" stroke-width="1.4" fill="none">
-    <path d="M650 70 760 118 865 48 980 110 1090 40 1190 100 1260 35"/>
-    <path d="M610 180 720 135 820 210 930 155 1040 205 1140 145 1245 205"/>
-    <path d="M690 285 790 235 900 305 1010 250 1120 310 1220 255"/>
-    <path d="M760 118 720 135 690 285 M865 48 820 210 790 235 M980 110 930 155 900 305 M1090 40 1040 205 1010 250 M1190 100 1140 145 1120 310 M1260 35 1245 205 1220 255"/>
-    <path d="M760 118 930 155 1090 40 M820 210 1040 205 1190 100 M900 305 1010 250 1140 145"/>
-  </g>
-  <g fill="#16c7ff">
-    <circle cx="650" cy="70" r="3"/><circle cx="760" cy="118" r="5"/><circle cx="865" cy="48" r="4"/>
-    <circle cx="980" cy="110" r="5"/><circle cx="1090" cy="40" r="4"/><circle cx="1190" cy="100" r="5"/>
-    <circle cx="1260" cy="35" r="3"/><circle cx="610" cy="180" r="3"/><circle cx="720" cy="135" r="4"/>
-    <circle cx="820" cy="210" r="5"/><circle cx="930" cy="155" r="4"/><circle cx="1040" cy="205" r="5"/>
-    <circle cx="1140" cy="145" r="4"/><circle cx="1245" cy="205" r="4"/><circle cx="690" cy="285" r="3"/>
-    <circle cx="790" cy="235" r="4"/><circle cx="900" cy="305" r="4"/><circle cx="1010" cy="250" r="4"/>
-    <circle cx="1120" cy="310" r="5"/><circle cx="1220" cy="255" r="4"/>
-  </g>
-  <g fill="#00bfff" opacity=".22" filter="url(#blur)"><circle cx="1060" cy="180" r="90"/><circle cx="1220" cy="80" r="65"/></g>
-  <path d="M0 0H1280V400H0Z" fill="url(#glow)" opacity=".08"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title desc">
+<title id="title">Mozafar Hayaeian — Artificial Intelligence and Machine Learning</title><desc id="desc">Dark navy portfolio banner with Mozafar Hayaeian's name, AI focus areas, and a subtle neural-network motif.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080D18"/><stop offset="1" stop-color="#101D30"/></linearGradient><linearGradient id="accent"><stop stop-color="#54D6D0"/><stop offset="1" stop-color="#68A7FF"/></linearGradient><radialGradient id="glow"><stop stop-color="#1D7890" stop-opacity=".28"/><stop offset="1" stop-color="#1D7890" stop-opacity="0"/></radialGradient></defs>
+<rect width="1280" height="420" rx="26" fill="url(#bg)"/><circle cx="1050" cy="210" r="330" fill="url(#glow)"/>
+<g stroke="#4FCBCB" stroke-opacity=".42" stroke-width="2" fill="none"><path d="M825 110 965 70 1090 130 1190 72M825 110 900 235 1045 205 1090 130M900 235 1010 330 1160 285 1045 205M1090 130 1190 72 1230 190 1160 285M965 70 1045 205 1010 330M825 110 760 205 900 235"/></g>
+<g fill="#65D9D0"><circle cx="825" cy="110" r="6"/><circle cx="965" cy="70" r="5"/><circle cx="1090" cy="130" r="8"/><circle cx="1190" cy="72" r="5"/><circle cx="900" cy="235" r="7"/><circle cx="1045" cy="205" r="6"/><circle cx="1010" cy="330" r="5"/><circle cx="1160" cy="285" r="8"/><circle cx="1230" cy="190" r="5"/><circle cx="760" cy="205" r="4"/></g>
+<rect x="74" y="76" width="5" height="238" rx="2.5" fill="url(#accent)"/>
+<text x="112" y="165" fill="#F4F7FB" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="54" font-weight="700" letter-spacing="1">MOZAFAR HAYAEIAN</text>
+<text x="115" y="220" fill="#B8C7D8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="25" letter-spacing="2">ARTIFICIAL INTELLIGENCE</text>
+<text x="115" y="265" fill="#6ED8D0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" letter-spacing="1">MACHINE LEARNING  ·  DEEP LEARNING  ·  MULTIMODAL AI</text>
+<text x="115" y="345" fill="#8295AA" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16">MSc Student · Computer Science and Engineering · University of Oulu</text></svg>
