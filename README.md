@@ -75,7 +75,7 @@ A comparative NLP framework for keyword extraction and ranking, combining statis
 A research resource collection accompanying work on traditional and deep generative oversampling methods for imbalanced classification.
 
 <p align="center">
-  <img src="docs/images/deep-oversampling-overview.svg" alt="Conceptual workflow showing generative models augmenting minority-class data" width="90%">
+  <img src="docs/images/deep-oversampling-overview.png" alt="Deep Oversampling: Generative Approaches for Imbalanced Learning" width="90%">
 </p>
 
 **Research map**
